@@ -8,5 +8,6 @@ import { RouterOutlet } from '@angular/router';
   styleUrl: './app.component.css'
 })
 export class AppComponent {
-  title = 'my-first-repo-app';
+  title = 'Hello github! This is my first angular push';
+  
 }
